@@ -68,3 +68,7 @@ src/
 ├── App.css        # Application styles
 └── main.jsx       # React entry point
 ```
+
+## Screenshot
+
+![Todo app](todo.png)
